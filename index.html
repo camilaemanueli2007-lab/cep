@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+      <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+      <main class="container">
+    <h1>BuscaCEP</h1>
+    <p class="subtitulo">Digite um CEP e descubra o endereço.</p>
+
+    <form id="form-cep">
+      <input type="text" id="input-cep" maxlength="9" placeholder="Ex: 30130010" required>
+      <button type="submit" id="btn-buscar">Buscar</button>
+    </form>
+
+    <p id="mensagem"></p>
+
+    <section id="resultado" class="oculto">
+      <p><strong>CEP:</strong> <span id="res-cep"></span></p>
+      <p><strong>Logradouro:</strong> <span id="res-logradouro"></span></p>
+      <p><strong>Bairro:</strong> <span id="res-bairro"></span></p>
+      <p><strong>Cidade:</strong> <span id="res-cidade"></span></p>
+    </section>
+  </main>
+</body>
+</html>
